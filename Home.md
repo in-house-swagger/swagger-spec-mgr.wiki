@@ -1,7 +1,7 @@
 # build
 
 ``` bash
-cd build
+cd build/
 ./build-product.sh
 
 ```
@@ -21,7 +21,7 @@ tar xzf ./swagger-spec-mgr_*.tar.gz
 url="localhost:8081"
 
 # 起動
-cd swagger-spec-mgr_*/bin
+cd swagger-spec-mgr_*/bin/
 ./server start
 echo $?
 
